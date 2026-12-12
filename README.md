@@ -1,43 +1,26 @@
-<h1 align="center">Hi 👋, I'm Taj</h1>
-<h3 align="center">A computer science student exploring game development and 3D design</h3>
+### 💻 Tech Stack
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=tbeene&label=Profile%20views&color=0e75b6&style=flat" alt="tbeene" /> </p>
+![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
+
+---
+
+### 📊 GitHub Stats
 
 <p align="left">
-  I'm a second-year CS student based in Marietta, Georgia. My main focus right now is experimenting with game development in Unity and learning 3D modeling in Blender. I'm still a beginner, but I love building projects, learning new tools, and seeing my ideas come to life.
-</p>
-
-<h3 align="left">Current Projects:</h3>
-<ul>
-  <li>🎮 Developing a few games in Unity</li>
-  <li>🖌 Creating 3D assets in Blender</li>
-  <li>💻 Learning and improving my skills in Java, C#, and Python</li>
-</ul>
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://github.com/tbeene" target="_blank">GitHub</a> •
-  <a href="https://www.linkedin.com/in/tahjir-beene/" target="_blank">LinkedIn</a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> 
-  </a> 
-  <a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.python.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> 
-  </a> 
-  <a href="https://unity.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/unity/unity-original.svg" alt="unity" width="40" height="40"/>
+  <a href="https://github.com/Tbeene">
+    <img src="https://github-readme-stats.vercel.app/api?username=Tbeene&show_icons=true&theme=dark&rank_icon=github&count_private=true" alt="Tahjir's GitHub Stats" height="195" />
   </a>
-  <a href="https://www.blender.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/blender/blender-original.svg" alt="blender" width="40" height="40"/>
+  <a href="https://github.com/Tbeene">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tbeene&layout=compact&theme=dark" alt="Top Languages" height="195" />
   </a>
 </p>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=tbeene&show_icons=true&locale=en&layout=compact" alt="tbeene" /></p>
-
+<p align="left">
+  <a href="https://github.com/Tbeene">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Tbeene&theme=dark" alt="GitHub Streak" height="195" />
+  </a>
+</p>
