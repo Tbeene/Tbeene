@@ -12,7 +12,7 @@
 
 <p align="left">
   <a href="https://github.com/Tbeene">
-    <img src="https://github-readme-stats.vercel.app/api?username=Tbeene&show_icons=true&theme=dark&rank_icon=github&count_private=true" alt="Tahjir's GitHub Stats" height="195" />
+    <img src="https://github-readme-stats.vercel.app/api?username=Tbeene&show_icons=true&theme=dark&rank_icon=github&count_private=true&hide=contribs" alt="Tahjir's GitHub Stats" height="195" />
   </a>
   <a href="https://github.com/Tbeene">
     <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tbeene&layout=compact&theme=dark" alt="Top Languages" height="195" />
